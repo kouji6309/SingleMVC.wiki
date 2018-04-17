@@ -35,6 +35,8 @@
 * [output](output)
 * [lang](lang)
 * [lang_load](lang_load)
+* [jwt_encode](jwt_encode)
+* [jwt_decode](jwt_decode)
 * [starts_with](starts_with)
 * [ends_with](ends_with)
 * [debug](debug)
@@ -42,8 +44,6 @@
 * [stopwatch](stopwatch)
 * [stopwatch_format](stopwatch_format)
 * [check_for_updates](check_for_updates)
-* [jwt_encode](jwt_encode)
-* [jwt_decode](jwt_decode)
 
 ## 變數
 
