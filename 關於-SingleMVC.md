@@ -157,11 +157,3 @@ class welcome extends Controller {
 ```
 Hello World
 ```
-
-更多功能與函數請見 [Wiki](https://github.com/kouji6309/SingleMVC/wiki)
-
----
-
-## 授權
-
-這個專案使用 MIT 授權條款 ，詳細條款在 [LICENSE.md](LICENSE.md)
