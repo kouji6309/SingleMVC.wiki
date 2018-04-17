@@ -9,6 +9,7 @@
 已定義
 * [DS](DS)
 * [VERSION](VERSION)
+* [ROOT](ROOT)
 * [VROOT](VROOT)
 * [SOURCE_DIR](SOURCE_DIR)
 * [LANG](LANG)
