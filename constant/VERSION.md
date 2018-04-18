@@ -3,6 +3,8 @@
 
 被用在 HTTP 回應中標示框架版本，以及 [check_for_updates](check_for_updates) 檢查更新函數。
 
+　
+
 ## 應用
 你可以直接在頁面上印出，沒什麼用途：
 ```php

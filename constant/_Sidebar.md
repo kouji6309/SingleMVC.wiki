@@ -11,7 +11,6 @@
   * [SOURCE_DIR](SOURCE_DIR)
   * [LANG](LANG)  
   - [PAUSE](PAUSE)
-  - [ROOT](ROOT)
   - [COOKIE_DIR](COOKIE_DIR)
   - [DEBUG_DIR](DEBUG_DIR)
 * [類別](參考#類別)

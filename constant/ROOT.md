@@ -3,6 +3,8 @@
 
 在框架中被用來定義 [SOURCE_DIR](SOURCE_DIR) 。
 
+　
+
 ## 應用
 
 主要有以下功能
@@ -11,24 +13,28 @@
 define('ROOT', 'E:\\www');
 require('SingleMVC.php');
 ```
+　
 
 2. 檢查腳本是否合法呼叫，寫在 index.php 以外的其他腳本的第一行：
 ```php
 defined('ROOT') or die('Access denied');
 ```
+　
 
 3. 定義其他目錄，如 [COOKIE_DIR](COOKIE_DIR) 和 [DEBUG_DIR](DEBUG_DIR) ：
 ```php
 define('COOKIE_DIR', ROOT.DS.'cookie');
 define('DEBUG_DIR', ROOT);
 ```
+　
 
 4. 與 [DS](DS) 一併使用來讀寫檔案：
 ```php
 $data = file_get_contents(ROOT.DS.'data'.DS.'file.txt');
 ```
+　
 
 ## 注意
 自行定義 ROOT 一定要在 ```require('SingleMVC.php');``` 之前，不然框架就會去定義它。
 
-資料夾分隔字元 [DS](DS) 在 ```require('SingleMVC.php');``` 之前不會被定義，這時請不要用它。
+資料夾分隔符號 [DS](DS) 在 ```require('SingleMVC.php');``` 之前不會被定義，這時請不要用它。
