@@ -10,5 +10,5 @@
   * [AutoLoader](AutoLoader)
   * [Controller](Controller)
   * [Model](Model)  
-* [方法](參考#方法)
+* [函數](參考#函數)
 * [變數](參考#變數)

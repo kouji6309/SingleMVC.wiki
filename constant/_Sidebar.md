@@ -15,5 +15,5 @@
   - [COOKIE_DIR](COOKIE_DIR)
   - [DEBUG_DIR](DEBUG_DIR)
 * [類別](參考#類別)
-* [方法](參考#方法)
+* [函數](參考#函數)
 * [變數](參考#變數)
