@@ -2,11 +2,12 @@
 
 [關於 Single MVC](Home)  
 [入門](入門)  
-[定義](定義)
+[參考](參考)
 
-## 常數
+## 參考
 
-已定義
+**已定義常數**
+
 * [DS](DS)
 * [VERSION](VERSION)
 * [ROOT](ROOT)
@@ -14,14 +15,14 @@
 * [SOURCE_DIR](SOURCE_DIR)
 * [LANG](LANG)
 
-可定義
+**可定義常數**
+
 * [PAUSE](PAUSE)
 * [ROOT](ROOT)
 * [COOKIE_DIR](COOKIE_DIR)
 * [DEBUG_DIR](DEBUG_DIR)
 
-
-## 類別
+**類別**
 
 * [SingleMVC](SingleMVC)
 * [Config](Config)
@@ -29,7 +30,7 @@
 * [Controller](Controller)
 * [Model](Model)
 
-## 函數
+**函數**
 
 * [header_404](header_404)
 * [input](input)
@@ -46,7 +47,7 @@
 * [stopwatch_format](stopwatch_format)
 * [check_for_updates](check_for_updates)
 
-## 變數
+**變數**
 
 * [$_DEBUG](%24_DEBUG)
 * [$_TIME](%24_TIME)
