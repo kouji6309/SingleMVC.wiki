@@ -3,7 +3,7 @@
 
 在框架中被用來定義 [SOURCE_DIR](SOURCE_DIR) 。
 
-　
+<br>
 
 ## 應用
 
@@ -13,26 +13,26 @@
 define('ROOT', 'E:\\www');
 require('SingleMVC.php');
 ```
-　
+<br>
 
 2. 檢查腳本是否合法呼叫，寫在 index.php 以外的其他腳本的第一行：
 ```php
 defined('ROOT') or die('Access denied');
 ```
-　
+<br>
 
 3. 定義其他目錄，如 [COOKIE_DIR](COOKIE_DIR) 和 [DEBUG_DIR](DEBUG_DIR) ：
 ```php
 define('COOKIE_DIR', ROOT.DS.'cookie');
 define('DEBUG_DIR', ROOT);
 ```
-　
+<br>
 
 4. 與 [DS](DS) 一併使用來讀寫檔案：
 ```php
 $data = file_get_contents(ROOT.DS.'data'.DS.'file.txt');
 ```
-　
+<br>
 
 ## 注意
 自行定義 ROOT 一定要在 ```require('SingleMVC.php');``` 之前，不然框架就會去定義它。

@@ -1,7 +1,7 @@
 ﻿## 說明
 取得輸入的資料。
 
-　
+<br>
 
 ## 原型
 ```php
@@ -21,7 +21,7 @@ mixed input(string $key = null, string $type = null);
 * 陣列：符合 type 的內容。
 * null：找不到資料。
 
-　
+<br>
 
 ## 應用
 在 GET 請求中取得索引為 q 的資料
@@ -30,7 +30,8 @@ public function index() {
     $query = input('q');
 }
 ```
-　
+
+<br>
 
 在 POST 請求中取得網址中索引為 q 的資料 (REST 用法參考[這裡]())
 ```php
@@ -38,7 +39,7 @@ public function index_post() {
     $query = input('q', 'get');
 }
 ```
-　
+<br>
 
 在 POST 請求中取得上傳的檔案
 ```php
@@ -46,7 +47,7 @@ public function index_post() {
     $files = input('file');
 }
 ```
-　
+<br>
 
 在 PUT 請求中取得輸入的資料
 ```php
