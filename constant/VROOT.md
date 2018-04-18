@@ -4,7 +4,7 @@
 <br>
 
 ## 應用
-主要是讓網址可以指向正確的位置，一般在 View 中使用，有時可搭配 [LANG](LANG) 來指定語系：
+主要是讓網址可以指向正確的位置，一般在 View 中使用，有時可搭配 [LANG](LANG (常數)) 來指定語系：
 ```php
 <link rel="stylesheet" type="text/css" href="<?=VROOT;?>/assets/css/theme-<?=LANG;?>.css">
 ```

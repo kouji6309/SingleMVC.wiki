@@ -9,7 +9,7 @@
   * [ROOT](ROOT)
   * [VROOT](VROOT)
   * [SOURCE_DIR](SOURCE_DIR)
-  * [LANG](LANG)  
+  * [LANG](LANG (常數))  
   - [PAUSE](PAUSE)
   - [COOKIE_DIR](COOKIE_DIR)
   - [DEBUG_DIR](DEBUG_DIR)

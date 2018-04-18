@@ -9,7 +9,7 @@
   * [header_404](header_404)
   * [input](input)
   * [output](output)
-  * [lang](lang (函數))
+  * [lang](lang)
   * [lang_load](lang_load)
   * [starts_with](starts_with)
   * [jwt_encode](jwt_encode)
