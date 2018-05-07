@@ -1,5 +1,5 @@
 ﻿## 說明
-輸出資料至緩衝區。
+輸出資料至緩衝區。[SingleMVC::outpot](SingleMVC#outpot) 的別名。
 
 <br>
 

@@ -1,1 +1,70 @@
-﻿
+﻿## 說明
+
+
+<br>
+
+## 原型
+```php
+class SingleMVC { 
+    /* 屬性 */
+    public static Config $config;
+    public static array $lang;
+    public static array $view;
+    
+    /* 方法 */
+    public __construct();
+    public static string require($file);
+    public static string require_check($file);
+    public static mixed input(string $key = null, string $type = null);
+    public static string output(string $view, mixed $data = [], bool $cr = false);
+    public static string lang(string $key = '');
+    public static bool lang_load(string $lang = '', string &$now = null);
+}
+```
+
+#### 屬性
+* ###### [config](Config)
+  程式組態設定。
+
+* ###### lang
+  載入的語系資料。
+
+* ###### view
+  單頁用的 View 內容。
+
+#### 方法
+* ###### __construct
+  建構函數。在建立時同時會執行 SingleMVC 框架的內容。
+
+* ###### [require](SingleMVC.require)
+  載入檔案。載入前會執行 require_check 做檢查。
+
+* ###### [require_check](SingleMVC.require_check)
+  檢查檔案是否可以載入。
+
+* ###### [input](input)
+  取得輸入的資料。
+
+* ###### [output](output)
+  輸出 View。
+
+* ###### [lang](lang)
+  取得語系內容。
+
+* ###### [lang_load](lang_load)
+  讀取語系。
+
+
+<br>
+
+## 應用
+當定義常數 [PAUSE](PAUSE) 後，需自行建立 SingleMVC 實例。
+```php
+define('PAUSE', true);
+require('SingleMVC.php');
+
+// M、V、C的程式碼...
+
+// 手動建立實例
+new SingleMVC();
+```

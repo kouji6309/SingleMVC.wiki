@@ -1,5 +1,5 @@
 ﻿## 說明
-取得語系內容。
+取得語系內容。[SingleMVC::lang](SingleMVC#lang) 的別名。
 
 <br>
 
