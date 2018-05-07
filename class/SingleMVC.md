@@ -26,7 +26,7 @@ class SingleMVC {
 * ###### [config](Config)
   程式組態設定。
 
-* ###### lang
+* ###### lang&nbsp;
   載入的語系資料。
 
 * ###### view
