@@ -23,13 +23,13 @@ class SingleMVC {
 ```
 
 #### 屬性
-* ###### [config](Config)
+* ###### [$config](Config)
   程式組態設定。
 
-* ###### lang&nbsp;
+* ###### $lang
   載入的語系資料。
 
-* ###### view
+* ###### $view
   單頁用的 View 內容。
 
 #### 方法
