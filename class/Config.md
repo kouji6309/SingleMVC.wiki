@@ -1,1 +1,70 @@
-﻿
+﻿## 說明
+框架的設定。可以自行在內部繼續新增其他屬性。
+
+<br>
+
+## 原型
+```php
+class Config { 
+    /* 屬性 */
+    public array $routes;
+    public array $db;
+    public string $lang;
+}
+```
+
+#### 屬性
+* ###### $routes
+  路由設定。指定要將哪個路徑改成另一個路徑，可用正規表示式。  
+  系統將識別索引 ```default``` 和 ```404``` 為 預設 與 找不到網頁 的路由。
+
+* ###### $db
+  資料庫設定。系統將識別以下索引：
+  * host：資料庫主機，預設 ```localhost```
+  * name：資料庫名稱，預設 ```default```
+  * username：帳號，預設 ```root```
+  * password：密碼 ，預設 空
+<br>
+
+* ###### $lang
+  預設語系名稱。需要與 [SOURCE_DIR](SOURCE_DIR)/lang 目錄中檔名一致。
+
+
+<br>
+
+## 應用
+設定路由
+```php
+SingleMVC::$config->routes = [
+    'default' => 'welcome/index',
+    '404' => 'welcome/error_404',
+    '(.*)' => 'welcome/index/$1',
+];
+```
+<br>
+
+設定資料庫
+```php
+SingleMVC::$config->db = [
+    'host' => 'localhost',
+    'name' => 'my_db',
+    'username' => 'root',
+    'password' => '********',
+];
+```
+<br>
+
+設定預設語系
+```php
+SingleMVC::$config->lang = 'ja-JP';
+```
+<br>
+
+設定其他項目
+```php
+SingleMVC::$config->is_dev = true;
+```
+<br>
+
+## 注意
+路由設定將依序讀取，與到符合的條件便套用並停止續繼往下比對。

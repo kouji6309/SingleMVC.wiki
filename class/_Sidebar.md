@@ -7,7 +7,6 @@
 * [類別](參考#類別)
   * [SingleMVC](SingleMVC)
   * [Config](Config)
-  * [AutoLoader](AutoLoader)
   * [Controller](Controller)
   * [Model](Model)  
 * [函數](參考#函數)
