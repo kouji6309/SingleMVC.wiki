@@ -10,7 +10,7 @@ class Controller extends AutoLoader { }
 <br>
 
 ## 應用
-建立請求的進入點
+建立請求的進入點，REST用法參考[這裡](REST)
 ```php
 class welcome extends Controller {
     public function index() {

@@ -32,7 +32,7 @@ public function index() {
 ```
 <br>
 
-在 POST 請求中取得網址中索引為 q 的資料 (REST 用法參考[這裡]())
+在 POST 請求中取得網址中索引為 q 的資料 (REST 用法參考[這裡](REST))
 ```php
 public function index_post() {
     $query = input('q', 'get');
