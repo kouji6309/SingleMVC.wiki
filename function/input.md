@@ -5,7 +5,7 @@
 
 ## 原型
 ```php
-mixed input(string $key = null, string $type = null);
+mixed input(mixed $key = null, string $type = null);
 ```
 
 #### 參數
@@ -17,8 +17,7 @@ mixed input(string $key = null, string $type = null);
   有效值：get、post、put、delete、head、connect、options、patch、file。
 
 #### 回應
-* 字串：符合 key 和 type 的內容。
-* 陣列：符合 type 的內容。
+* 字串/陣列：符合 key 和 type 的內容。
 * null：找不到資料。
 
 <br>
@@ -28,6 +27,14 @@ mixed input(string $key = null, string $type = null);
 ```php
 public function index() {
     $query = input('q');
+}
+```
+<br>
+
+在 GET 請求中取得索引為 data 中 name 的資料
+```php
+public function indext() {
+    $name = input(['data', 'name']);
 }
 ```
 <br>

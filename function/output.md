@@ -5,7 +5,7 @@
 
 ## 原型
 ```php
-string output(string $view, mixed $data = [], bool $cr = false);
+string output(string $view, mixed $data = [], mixed $flag = false);
 ```
 
 #### 參數
@@ -16,8 +16,10 @@ string output(string $view, mixed $data = [], bool $cr = false);
 * ###### data
   輸出的資料。若為陣列或物件且 view 為 View 名稱將會展開成員。
 
-* ###### cr
-  是否回傳輸出結果，並清除緩衝區。
+* ###### flag
+  附加選項。
+  * 布林：是否傳回並清除輸出的內容
+  * 整數：指定 HTTP 回應碼
 
 #### 回應
 * 字串：輸出至緩衝區的內容。
