@@ -21,6 +21,7 @@ class SingleMVC {
     public static bool lang_load(string $lang = '', string &$now = null);
 }
 ```
+<br>
 
 #### 屬性
 * ###### [$config](Config)
