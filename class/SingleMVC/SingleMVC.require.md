@@ -15,8 +15,8 @@ public static string require($file);
   檔案路徑。
 
 #### 回應
-* 布林：```false```，檔案不存在或無法讀取。
 * 字串：成功載入，檔案路徑。
+* 布林：```false```，檔案不存在或無法讀取。
 
 <br>
 

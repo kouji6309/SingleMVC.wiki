@@ -16,7 +16,7 @@ protected PDOStatement db_prepare(string $statement);
 
 #### 回應
 * 物件：SQL 準備結果
-* 布林：沒有連線或執行失敗
+* 布林：```false```，沒有連線或執行失敗
 
 <br>
 

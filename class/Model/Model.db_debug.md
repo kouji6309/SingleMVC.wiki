@@ -13,7 +13,7 @@ protected string db_debug();
 
 #### 回應
 * 字串：錯誤資訊
-* 布林：執行失敗
+* 布林：```false```，執行失敗
 
 <br>
 

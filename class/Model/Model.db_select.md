@@ -14,7 +14,7 @@ protected array db_select(bool $force_array = false);
 
 #### 回應
 * 陣列：查詢結過
-* 布林：沒有連線或執行失敗
+* 布林：```false```，沒有連線或執行失敗
 
 <br>
 
