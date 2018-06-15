@@ -11,6 +11,22 @@ abstract class Model extends AutoLoader {
     protected PDOStatement $db_statement;
     
     /* 方法 */
+    protected bool db_connect();
+    protected string db_debug();
+    protected bool db_begin();
+    protected bool db_commit();
+    protected bool db_rollBack();
+    protected PDOStatement db_query(string $statement);
+    protected PDOStatement db_prepare(string $statement);
+    protected string db_insert();
+    protected array db_select(bool $force_array = false);
+    protected int db_update();
+    protected bool db_bind(
+        mixed $parameter,
+        mixed $value = '',
+        int $type = PDO::PARAM_STR
+    );
+
     protected static string password_hash(string $password);
     protected static bool password_verify(string $password, string $hash);
 
@@ -33,79 +49,68 @@ abstract class Model extends AutoLoader {
         int $length = -1,
         bool $get_header = false
     );
-
-    protected bool db_connect();
-    protected PDOStatement db_query(string $statement);
-    protected PDOStatement db_prepare(string $statement);
-    protected string db_insert();
-    protected array db_select(bool $force_array = false);
-    protected int db_update();
-    protected bool db_bind(mixed $parameter, mixed $value = '', int $type = PDO::PARAM_STR);
-    protected bool db_begin();
-    protected bool db_commit();
-    protected bool db_rollBack();
-    protected string db_debug();
 }
 ```
 <br>
 
 #### 屬性
-* ###### $db_pdo
-  。
+* ###### [$db_pdo](Model.db_pdo)
+  PDO 物件。框架中所有繼承 Model 的物件將共用連線。
 
-* ###### $db_statement
-  。
+* ###### [$db_statement](Model.db_statement)
+  最後的 PDO 敘述。每個繼承 Model 的物件各自擁有。
 
 
 #### 方法
-* ###### password_hash
-  。
+* ###### [db_connect](Model.db_connect)
+  連線 SQL 資料庫。傳回是否已連線。
 
-* ###### password_verify
-  。
+* ###### [db_begin](Model.db_begin)
+  開始交易。
 
-* ###### request
-  。
+* ###### [db_commit](Model.db_commit)
+  提交交易。
 
-* ###### request_async
-  。
+* ###### [db_rollBack](Model.db_rollBack)
+  復原交易。
 
-* ###### request_run
-  。
+* ###### [db_debug](Model.db_debug)
+  取得除錯資訊。
 
-* ###### db_connect
-  。
-
-* ###### db_query
-  。
+* ###### [db_query](Model.db_query)
+  執行 SQL 指令。傳回 PDO 敘述。
 
 * ###### db_prepare
-  。
+  準備 SQL 指令。傳回 PDO 敘述。
 
 * ###### db_insert
-  。
+  插入資料。傳回新增的編號。
 
 * ###### db_select
-  。
+  取得資料。
 
 * ###### db_update
-  。
+  更新資料。傳回更新列數。
 
 * ###### db_bind
-  。
+  綁定數值。
 
-* ###### db_begin
-  。
+　
+* ###### [password_hash](Model.password_hash)
+  建立密碼的雜湊值。原生函數 [password_hash](http://php.net/manual/en/function.password-hash.php) 的別名。
 
-* ###### db_commit
-  。
+* ###### [password_verify](Model.password_verify)
+  驗證密碼與雜湊值。原生函數 [password_verify](http://php.net/manual/en/function.password-verify.php) 的別名。
 
-* ###### db_rollBack
-  。
+　
+* ###### request
+  建立並執行一個請求。
 
-* ###### db_debug
-  。
+* ###### request_async
+  建立一個非同步請求。
 
+* ###### request_run
+  執行多個非同步請求。
 
 <br>
 
