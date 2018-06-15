@@ -21,7 +21,7 @@ protected PDOStatement db_query(string $statement);
 ## 應用
 執行一段 SQL
 ```php
-$this->db_query('CREATE TABLE `users` (`id` int(11), `name` varchar(50))');
+$this->db_query('CREATE TABLE `users` (`id` int(11), `name` varchar(50));');
 ```
 
 <br>

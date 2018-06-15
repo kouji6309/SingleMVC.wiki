@@ -80,20 +80,20 @@ abstract class Model extends AutoLoader {
 * ###### [db_query](Model.db_query)
   執行 SQL 指令。傳回 PDO 敘述。
 
-* ###### db_prepare
+* ###### [db_prepare](Model.db_prepare)
   準備 SQL 指令。傳回 PDO 敘述。
 
-* ###### db_insert
+* ###### [db_bind](Model.db_bind)
+  綁定數值。
+
+* ###### [db_insert](Model.db_insert)
   插入資料。傳回新增的編號。
 
-* ###### db_select
+* ###### [db_select](Model.db_select)
   取得資料。
 
-* ###### db_update
+* ###### [db_update](Model.db_update)
   更新資料。傳回更新列數。
-
-* ###### db_bind
-  綁定數值。
 
 　
 * ###### [password_hash](Model.password_hash)
@@ -103,19 +103,19 @@ abstract class Model extends AutoLoader {
   驗證密碼與雜湊值。原生函數 [password_verify](http://php.net/manual/en/function.password-verify.php) 的別名。
 
 　
-* ###### request
+* ###### [request](Model.request)
   建立並執行一個請求。
 
-* ###### request_async
+* ###### [request_async](Model.request_async)
   建立一個非同步請求。
 
-* ###### request_run
+* ###### [request_run](Model.request_run)
   執行多個非同步請求。
 
 <br>
 
 ## 應用
-。
+
 ```php
 
 ```

@@ -1,7 +1,5 @@
 ﻿## 說明
-開始交易，[PDO::beginTransaction](http://php.net/manual/en/pdo.begintransaction.php) 的別名。
-
-一般與 [db_commit](Model.db_commit) 和 [db_rollBack](Model.db_rollBack) 一起使用。
+開始交易，[PDO::beginTransaction](http://php.net/manual/en/pdo.begintransaction.php) 的別名。一般與 [db_commit](Model.db_commit) 和 [db_rollBack](Model.db_rollBack) 一起使用。
 
 <br>
 
@@ -24,7 +22,7 @@ protected bool db_begin();
 try {
     $this->db_begin();
 
-    $this->db_prepare('INSERT INTO `users` (`id`, `name`) VALUES (:id, :name)');
+    $this->db_prepare('INSERT INTO `users` (`id`, `name`) VALUES (:id, :name);');
     $this->db_bind([':id' => 1, ':name' => 'kouji']);
     $this->db_insert();
 

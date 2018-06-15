@@ -1,7 +1,5 @@
 ﻿## 說明
-復原交易，[PDO::rollBack](http://php.net/manual/en/pdo.rollback.php) 的別名。
-
-一般與 [db_begin](Model.db_begin) 和 [db_commit](Model.db_commit) 一起使用。
+復原交易，[PDO::rollBack](http://php.net/manual/en/pdo.rollback.php) 的別名。一般與 [db_begin](Model.db_begin) 和 [db_commit](Model.db_commit) 一起使用。
 
 <br>
 

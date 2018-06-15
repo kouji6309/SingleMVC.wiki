@@ -1,5 +1,5 @@
 ﻿## 說明
-連線 SQL 資料庫。可複寫成自己的連線方式。
+連線 SQL 資料庫。可覆寫成自己的連線方式。
 
 本方法會被每個資料庫方法呼叫，檢查 [$db_pdo](Model.db_pdo) 是否可用，確認有連線各方法才會繼續執行。
 
@@ -30,7 +30,7 @@ if ($this->db_connect()) {
 <br>
 
 
-自訂連線，複寫原有的方法
+自訂連線，覆寫原有的方法
 ```php
 protected function db_connect() {
     try {
