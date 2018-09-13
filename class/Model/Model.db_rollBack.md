@@ -19,16 +19,14 @@ protected bool db_rollBack();
 ## 應用
 執行交易並確認
 ```php
-try {
-    $this->db_begin();
+$this->db_begin();
 
-    $this->db_prepare('INSERT INTO `users` (`id`, `name`) VALUES (:id, :name)');
-    $this->db_bind([':id' => 1, ':name' => 'kouji']);
-    $this->db_insert();
+$this->db_prepare('INSERT INTO `users` (`id`, `name`) VALUES (:id, :name);');
+$this->db_bind([':id' => 1, ':name' => 'kouji']);
+if ($this->db_insert() === false) {
+	$this->db_rollBack();
+	return;
+}
 
-    $this->db_commit();
-}
-catch (Exception $ex) {
-    $this->db_rollBack();
-}
+$this->db_commit();
 ```
