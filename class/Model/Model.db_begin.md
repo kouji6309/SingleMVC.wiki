@@ -24,8 +24,8 @@ $this->db_begin();
 $this->db_prepare('INSERT INTO `users` (`id`, `name`) VALUES (:id, :name);');
 $this->db_bind([':id' => 1, ':name' => 'kouji']);
 if ($this->db_insert() === false) {
-	$this->db_rollBack();
-	return;
+    $this->db_rollBack();
+    return;
 }
 
 $this->db_commit();
