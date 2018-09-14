@@ -1,5 +1,5 @@
 ﻿## 說明
-虛擬根目錄，相對於網站根目錄。定義成 [執行腳本(SCRIPT_NAME)](http://php.net/manual/en/reserved.variables.server.php) 所在的虛擬目錄。
+虛擬根目錄，相對於網站根目錄。定義成 [執行腳本(SCRIPT_NAME)](https://secure.php.net/manual/en/reserved.variables.server.php) 所在的虛擬目錄。
 
 <br>
 

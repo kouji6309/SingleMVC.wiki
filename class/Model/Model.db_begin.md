@@ -1,5 +1,5 @@
 ﻿## 說明
-開始交易，[PDO::beginTransaction](http://php.net/manual/en/pdo.begintransaction.php) 的別名。一般與 [db_commit](Model.db_commit) 和 [db_rollBack](Model.db_rollBack) 一起使用。
+開始交易，[PDO::beginTransaction](https://secure.php.net/manual/en/pdo.begintransaction.php) 的別名。一般與 [db_commit](Model.db_commit) 和 [db_rollBack](Model.db_rollBack) 一起使用。
 
 <br>
 

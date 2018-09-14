@@ -29,7 +29,7 @@ protected static mixed request(
 * ###### option
   設定選項，可用以下索引名稱  
   ```Header```：指定傳送的頭欄位，會套用 ```curl_setopt($ch, CURLOPT_HTTPHEADER, $key.': '.$val)```
-  ```Option```：curl 設定，會套用 ```curl_setopt($ch, $key, $val)```，詳細項目參考 [PHP文件](https://php.net/manual/en/function.curl-setopt.php)  
+  ```Option```：curl 設定，會套用 ```curl_setopt_array($ch, $option)```，詳細項目參考 [PHP文件](https://secure.php.net/manual/en/function.curl-setopt-array.php)  
   
   以下是為方便使用，額外提出可設定的欄位，會覆蓋使用 ```Header``` 和 ```Option``` 的設定  
   ```Cookie```：指定要送出的 Cookie 內容  

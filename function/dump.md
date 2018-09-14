@@ -1,5 +1,5 @@
 ﻿## 說明
-傾印資料。[var_dump](http://php.net/manual/en/function.var-dump.php) 的別名，使用方式相同。
+傾印資料。[var_dump](https://secure.php.net/manual/en/function.var-dump.php) 的別名，使用方式相同。
 
 <br>
 

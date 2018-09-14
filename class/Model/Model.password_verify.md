@@ -1,5 +1,5 @@
 ﻿## 說明
-驗證密碼與雜湊值。原生函數 [password_verify](http://php.net/manual/en/function.password-verify.php) 的別名。
+驗證密碼與雜湊值。原生函數 [password_verify](https://secure.php.net/manual/en/function.password-verify.php) 的別名。
 
 <br>
 

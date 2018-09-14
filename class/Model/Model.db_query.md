@@ -1,5 +1,5 @@
 ﻿## 說明
-執行 SQL 指令，第一個 [PDO::query](http://php.net/manual/en/pdo.query.php) 的別名。可用來建立/刪除表格、設定屬性等。
+執行 SQL 指令，第一個 [PDO::query](https://secure.php.net/manual/en/pdo.query.php) 的別名。可用來建立/刪除表格、設定屬性等。
 
 <br>
 

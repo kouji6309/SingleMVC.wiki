@@ -97,10 +97,10 @@ abstract class Model extends AutoLoader {
 
 　
 * ###### [password_hash](Model.password_hash)
-  建立密碼的雜湊值。原生函數 [password_hash](http://php.net/manual/en/function.password-hash.php) 的別名。
+  建立密碼的雜湊值。原生函數 [password_hash](https://secure.php.net/manual/en/function.password-hash.php) 的別名。
 
 * ###### [password_verify](Model.password_verify)
-  驗證密碼與雜湊值。原生函數 [password_verify](http://php.net/manual/en/function.password-verify.php) 的別名。
+  驗證密碼與雜湊值。原生函數 [password_verify](https://secure.php.net/manual/en/function.password-verify.php) 的別名。
 
 　
 * ###### [request](Model.request)

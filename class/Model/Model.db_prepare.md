@@ -1,5 +1,5 @@
 ﻿## 說明
-準備 SQL 指令。[PDO::prepare](http://php.net/manual/en/pdo.prepare.php) 的別名。
+準備 SQL 指令。[PDO::prepare](https://secure.php.net/manual/en/pdo.prepare.php) 的別名。
 
 使用 ```:name``` 表示要綁定的具名參數，使用 ```?``` 表示要綁定的匿名參數。
 
