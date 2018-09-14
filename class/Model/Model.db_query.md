@@ -10,11 +10,11 @@ protected PDOStatement db_query(string $statement);
 
 #### 參數
 * ###### statement
-  SQL 指令
+  SQL 指令。
 
 #### 回應
 * 物件：SQL 執行結果
-* 布林：```false```，沒有連線或執行失敗
+* 布林：```false```，沒有連線或執行失敗。
 
 <br>
 

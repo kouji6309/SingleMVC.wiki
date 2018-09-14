@@ -4,7 +4,7 @@
 <br>
 
 ## 應用
-在使用 [debug](debug) 函數前，在任意處定義它：
+在使用 [debug](debug) 函數前，在任意處定義它
 ```php
 define('DEBUG_DIR', ROOT.DS.'logs');
 ```

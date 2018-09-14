@@ -6,7 +6,7 @@
 <br>
 
 ## 應用
-通常只有在覺得執行速度不夠快時才需要這樣做：
+通常只有在覺得執行速度不夠快時才需要這樣做
 ```php
 define('PAUSE', true);
 require('SingleMVC.php');

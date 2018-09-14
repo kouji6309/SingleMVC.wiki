@@ -4,7 +4,7 @@
 <br>
 
 ## 應用
-主要用在畫面上，通常搭配 [VROOT](VROOT) 來指定特定語系的資源：
+主要用在畫面上，通常搭配 [VROOT](VROOT) 來指定特定語系的資源
 ```php
 <img src="<?=VROOT;?>/assets/images/title-<?=LANG;?>.png" />
 ```

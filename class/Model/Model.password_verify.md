@@ -10,13 +10,13 @@ protected static bool password_verify(string $password, string $hash);
 
 #### 參數
 * ###### password
-  輸入的密碼
+  輸入的密碼。
 
 * ###### hash
-  雜湊值
+  雜湊值。
 
 #### 回應
-密碼是否正確
+密碼是否正確。
 
 <br>
 

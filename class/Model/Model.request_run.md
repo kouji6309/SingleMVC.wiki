@@ -16,7 +16,7 @@ protected static mixed request_run(
 #### 參數
 * ###### rs
   請求物件，可接受三種輸入：  
-  * cURL 控制代碼
+  * cURL 控制代碼。
   * cURL 控制代碼的陣列，例 
     ```php
     [$ch1, $ch2]
@@ -28,15 +28,15 @@ protected static mixed request_run(
         ['request' => $ch2, 'other key' => ...],
     ]
     ```
-  每種會傳回不同的結果
+  每種會傳回不同的結果。
 
 * ###### start
-  開始索引，若超過 rs 範圍則為 0  
-  若 rs 為 cURL 控制代碼 則忽略
+  開始索引，若超過 rs 範圍則為 0。  
+  若 rs 為 cURL 控制代碼 則忽略。
 
 * ###### length
-  長度，表示從 start 開始執行幾個，若為 -1 或超過結陣列尾則執行全部  
-  若 rs 為 cURL 控制代碼 則忽略
+  長度，表示從 start 開始執行幾個，若為 -1 或超過結陣列尾則執行全部。  
+  若 rs 為 cURL 控制代碼 則忽略。
 
 * ###### get_header
   是否傳回 Header，是則將結果結構改為
@@ -45,9 +45,9 @@ protected static mixed request_run(
     ```
 
 #### 回應
-* 布林：執行失敗
-* 字串：回應內容，當 rs 為 cURL 控制代碼時
-* 陣列：回應內容
+* 布林：```false```，執行失敗
+* 字串：回應內容，當 rs 為 cURL 控制代碼時。
+* 陣列：回應內容。
   * 當 rs 為 cURL 控制代碼的陣列時，結構為
     ```php
     ['...', '...', ...]

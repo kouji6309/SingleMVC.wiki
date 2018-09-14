@@ -4,7 +4,7 @@
 <br>
 
 ## 應用
-當腳本或檔案在 source 目錄中時，省去自己串目錄：
+當腳本或檔案在 source 目錄中時，省去自己串目錄
 ```php
 require_once(SOURCE_DIR.DS.'3rd'.DS.'excel.php');
 

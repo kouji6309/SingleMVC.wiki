@@ -10,11 +10,11 @@ protected array db_select(bool $force_array = false);
 
 #### 參數
 * ###### force_array
-  單筆資料仍傳回二維陣列
+  單筆資料仍傳回二維陣列。
 
 #### 回應
-* 陣列：查詢結過
-* 布林：```false```，沒有連線或執行失敗
+* 陣列：查詢結過。
+* 布林：```false```，沒有連線或執行失敗。
 
 <br>
 

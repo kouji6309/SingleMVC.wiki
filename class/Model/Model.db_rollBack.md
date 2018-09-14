@@ -9,10 +9,10 @@ protected bool db_rollBack();
 ```
 
 #### 參數
-無
+無。
 
 #### 回應
-成功或失敗
+成功或失敗。
 
 <br>
 

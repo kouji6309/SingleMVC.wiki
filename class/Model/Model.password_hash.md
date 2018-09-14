@@ -12,11 +12,11 @@ protected static string password_hash(string $password);
 
 #### 參數
 * ###### password
-  原始密碼
+  原始密碼。
   
 
 #### 回應
-密碼的雜湊值
+密碼的雜湊值。
 
 <br>
 

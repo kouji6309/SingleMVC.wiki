@@ -10,16 +10,16 @@ protected bool db_bind(mixed $parameter, mixed $value = '', int $type = PDO::PAR
 
 #### 參數
 * ###### parameter
-  具名參數名稱、匿名參數編號 或 包含參數名稱與值的陣列
+  具名參數名稱、匿名參數編號 或 包含參數名稱與值的陣列。
 
 * ###### value
-  數值
+  數值。
 
 * ###### type
-  資料型別
+  資料型別。
 
 #### 回應
-是否成功綁定
+是否成功綁定。
 
 <br>
 
