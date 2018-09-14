@@ -6,8 +6,8 @@
 ## 原型
 ```php
 protected static mixed request(
-    string $url, string
-    $method = 'get',
+    string $url,
+    string $method = 'get',
     mixed $data = [],
     array $option = [],
     bool $get_header = false
@@ -29,9 +29,9 @@ protected static mixed request(
 * ###### option
   設定選項，可用以下索引名稱  
   ```Header```：指定傳送的頭欄位，會套用 ```curl_setopt($ch, CURLOPT_HTTPHEADER, $key.': '.$val)```
-  ```Option```：curl 設定，會套用 ```curl_setopt($ch, $key, $val)```  
+  ```Option```：curl 設定，會套用 ```curl_setopt($ch, $key, $val)```，詳細項目參考 [PHP文件](https://php.net/manual/en/function.curl-setopt.php)  
   
-  以下是為方便使用，額外提出可設定的欄位  
+  以下是為方便使用，額外提出可設定的欄位，會覆蓋使用 ```Header``` 和 ```Option``` 的設定  
   ```Cookie```：指定要送出的 Cookie 內容  
   ```Cookie-File```：若有定義 [COOKIE_DIR](COOKIE_DIR)，則會在下面建立以此為名的 Cookie 檔案  
   ```SSL-Verify```：是否要驗證 SSL 憑證  
@@ -39,35 +39,55 @@ protected static mixed request(
   ```HTTP-Version```：指定 HTTP 版本  
 
 * ###### get_header
-  是否傳回 HTTP 頭欄位，是則傳回陣列型別
+  是否傳回 Header，是則將結果結構改為
+    ```php
+    ['header' => [ ... ], 'content' => '...']
+    ```
   
 #### 回應
+* 布林：執行失敗
 * 字串：請求結果的內容
-* 陣列：請求結果的頭欄位與內容，索引分別為 ```header``` 和 ```content```
-
+* 陣列：請求結果的頭欄位與內容
 <br>
 
 ## 應用
 取得指定網址的資料
 ```php
-
+$result = self::request('https://www.example.com/');
 ```
 <br>
 
 傳送資料到指定路徑
 ```php
-
+$data = [
+    'username' => 'user',
+    'password' => 'Passw0rd',
+];
+$result = self::request('https://www.example.com/api/login', 'post', $data);
 ```
 <br>
 
-傳送資料到指定路徑(JSON)
+傳送 JSON 資料到指定路徑
 ```php
-
+$data = [
+    'username' => 'user',
+    'password' => 'Passw0rd',
+];
+$result = self::request('https://www.example.com/api/login', 'post', $data, [
+    'Header' => [
+        'Content-Type' => 'application/json',
+    ],
+]);
 ```
 <br>
 
 取得指定網址的頭欄位與資料
 ```php
-
+$result = self::request('https://www.example.com/api/login', 'get', null, null, true);
+if ($result['header']['Status'] == 200) {
+    $content = $result['content'];
+} else {
+    throw new Exception('Error');
+}
 ```
 <br>

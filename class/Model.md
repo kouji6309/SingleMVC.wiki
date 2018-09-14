@@ -43,8 +43,8 @@ abstract class Model extends AutoLoader {
         mixed $data = [],
         array $option = []
     );
-    protected static array request_run(
-        array $rs = [],
+    protected static mixed request_run(
+        mixed $rs,
         int $start = 0,
         int $length = -1,
         bool $get_header = false
