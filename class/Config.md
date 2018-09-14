@@ -33,12 +33,12 @@ class Config {
 <br>
 
 ## 應用
-設定路由
+設定路由，詳細路由設定請參考[這裡](路由)
 ```php
 SingleMVC::$config->routes = [
     'default' => 'welcome/index',
     '404' => 'welcome/error_404',
-    '(.*)' => 'welcome/index/$1',
+    '(.+)' => 'welcome/index/$1',
 ];
 ```
 <br>
@@ -67,4 +67,4 @@ SingleMVC::$config->is_dev = true;
 <br>
 
 ## 注意
-路由設定將依序讀取，與到符合的條件便套用並停止續繼往下比對。
+路由設定將依序讀取，與到符合的條件便套用並停止續繼往下比對，詳細路由設定請參考[這裡](路由)。

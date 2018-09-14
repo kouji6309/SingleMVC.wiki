@@ -16,20 +16,20 @@ string stopwatch_format(array $format = []);
   區塊(block)的內容將依序填入註記、實行次數和執行時間。
   
   預設使用以下格式：  
-```php
-$format = [
-    'total' => [
-        'head' => "Tag\tTime\t\tSplits\tLaps\n",
-        'body' => "%s\t%.3f\t%.3f\t%.3f\n",
-        'foot' => "\n"
-    ],
-    'block' => [
-        'head' => "Tag\tCount\tTime\n",
-        'body' => "%s\t%.3f\t%.3f\n",
-        'foot' => "\n"
-    ]
-]
-```
+  ```php
+  $format = [
+      'total' => [
+          'head' => "Tag\tTime\t\tSplits\tLaps\n",
+          'body' => "%s\t%.3f\t%.3f\t%.3f\n",
+          'foot' => "\n"
+      ],
+      'block' => [
+          'head' => "Tag\tCount\tTime\n",
+          'body' => "%s\t%.3f\t%.3f\n",
+          'foot' => "\n"
+      ]
+  ]
+  ```
 
 
 #### 回應

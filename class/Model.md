@@ -115,7 +115,13 @@ abstract class Model extends AutoLoader {
 <br>
 
 ## 應用
-
+建立模型，並使用框架提供的功能
 ```php
-
+class News extends Model {
+    public function getNews($id) {
+        $r = self::request('https://www.example.com/api/news', 'get', ['id' => $id]);
+        $r = json_decode($r, true);
+        return $r['data'] ?? 'error';
+    }
+}
 ```
