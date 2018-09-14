@@ -1,5 +1,5 @@
 ﻿## 說明
-建立一個即將對指定網址請求的資源，但不執行請求。
+建立一個即將對指定網址請求的資源，但不執行請求。通常接續使用 [Model::request_run](Model.request_run)。
 
 <br>
 
@@ -40,7 +40,10 @@ protected static resource request_async(
 ```php
 $chs = [];
 for ($i = 1; $i <= 10; $i++) {
-    $chs[] = self::request_async('https://www.example.com/api/news', 'get', ['id' => $i]);
+    $chs[] = self::request_async(
+        'https://www.example.com/api/news',
+        'get', ['id' => $i]
+    );
 }
 $result = self::request_run($chs);
 ```

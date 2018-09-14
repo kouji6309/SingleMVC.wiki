@@ -1,5 +1,5 @@
 ﻿## 說明
-執行一個或多個請求資源。
+執行一個或多個請求資源。通常接在 [Model::request_async](Model.request_async) 後面。
 
 <br>
 
@@ -68,7 +68,10 @@ protected static mixed request_run(
 ```php
 $chs = [];
 for ($i = 1; $i <= 10; $i++) {
-    $chs[] = self::request_async('https://www.example.com/api/news', 'get', ['id' => $i]);
+    $chs[] = self::request_async(
+        'https://www.example.com/api/news',
+        'get', ['id' => $i]
+    );
 }
 $result = self::request_run($chs);
 ```
@@ -78,7 +81,10 @@ $result = self::request_run($chs);
 ```php
 $chs = [];
 for ($i = 1; $i <= 30; $i++) {
-    $chs[] = self::request_async('https://www.example.com/api/news', 'get', ['id' => $i]);
+    $chs[] = self::request_async(
+        'https://www.example.com/api/news',
+        'get', ['id' => $i]
+    );
 }
 $result1 = self::request_run($chs, 0, 10);
 $result2 = self::request_run($chs, 10, 10);
@@ -91,7 +97,10 @@ $result3 = self::request_run($chs, 20, 10);
 $chs = [];
 for ($i = 1; $i <= 10; $i++) {
     $chs[] = [
-        'request' => self::request_async('https://www.example.com/api/news', 'get', ['id' => $i]),
+        'request' => self::request_async(
+            'https://www.example.com/api/news',
+            'get', ['id' => $i]
+        ),
         'id' => $i,
     ];
 }
