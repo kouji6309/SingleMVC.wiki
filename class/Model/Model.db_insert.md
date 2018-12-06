@@ -5,7 +5,7 @@
 
 ## 原型
 ```php
-protected string db_insert();
+protected mixed db_insert();
 ```
 
 #### 參數
@@ -13,6 +13,7 @@ protected string db_insert();
 
 #### 回應
 * 字串：最後插入的編號。
+* 整數：插入的列數。
 * 布林：```false```，沒有連線或執行失敗。
 
 <br>

@@ -18,7 +18,7 @@ abstract class Model extends AutoLoader {
     protected bool db_rollBack();
     protected PDOStatement db_query(string $statement);
     protected PDOStatement db_prepare(string $statement);
-    protected string db_insert();
+    protected mixed db_insert();
     protected array db_select(bool $force_array = false);
     protected int db_update();
     protected bool db_bind(
