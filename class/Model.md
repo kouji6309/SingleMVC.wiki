@@ -5,7 +5,7 @@
 
 ## 原型
 ```php
-abstract class Model extends AutoLoader {
+abstract class Model {
     /* 屬性 */
     protected static PDO $db_pdo;
     protected PDOStatement $db_statement;

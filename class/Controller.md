@@ -5,7 +5,7 @@
 
 ## 原型
 ```php
-abstract class Controller extends AutoLoader { }
+abstract class Controller { }
 ```
 <br>
 

@@ -5,7 +5,7 @@
 
 ## 原型
 ```php
-class Config { 
+class FrameworkConfig { 
     /* 屬性 */
     public array $routes;
     public array $db;

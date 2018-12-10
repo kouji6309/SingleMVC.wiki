@@ -7,7 +7,7 @@
 ```php
 class SingleMVC { 
     /* 屬性 */
-    public static Config $config;
+    public static FrameworkConfig $config;
     public static array $lang;
     public static array $view;
     
@@ -24,7 +24,7 @@ class SingleMVC {
 <br>
 
 #### 屬性
-* ###### [$config](Config)
+* ###### [$config](FrameworkConfig)
   程式組態設定。
 
 * ###### $lang

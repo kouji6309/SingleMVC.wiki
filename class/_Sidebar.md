@@ -6,7 +6,7 @@
 * [常數](參考#常數)
 * [類別](參考#類別)
   * [SingleMVC](SingleMVC)
-  * [Config](Config)
+  * [FrameworkConfig](FrameworkConfig)
   * [Controller](Controller)
   * [Model](Model)  
 * [函數](參考#函數)
