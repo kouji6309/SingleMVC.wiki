@@ -48,6 +48,13 @@ output('html', '<div class="red">OK</div>');
 ```
 <br>
 
+輸出 JSON ([REST](REST) 錯誤訊息)
+```php
+output('json', ['message' => 'not found'], 404);
+```
+
+<br>
+
 取得 JSON
 ```php
 $json = output('json', ['key' => 'value'], true);

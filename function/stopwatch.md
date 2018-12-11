@@ -28,7 +28,7 @@ stopwatch('結束');
 ```
 <br>
 
-記錄區塊的實行時間
+記錄區塊的執行時間
 ```php
 for ($i = 0; $i < 10; $i++) {
     stopwatch('FOR迴圈');

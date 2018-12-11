@@ -7,6 +7,7 @@
 ```php
 class FrameworkConfig { 
     /* 屬性 */
+    public array $session;
     public array $routes;
     public array $db;
     public string $lang;
@@ -14,9 +15,16 @@ class FrameworkConfig {
 ```
 
 #### 屬性
+* ###### $session
+  會話設定。將會當作 [session_start](http://php.net/manual/en/function.session-start.php) 的參數使用。  
+
+<br>
+
 * ###### $routes
   路由設定。指定要將哪個路徑改成另一個路徑，可用正規表示式。  
   系統將識別索引 ```default``` 和 ```404``` 為 預設 與 找不到網頁 的路由。
+
+<br>
 
 * ###### $db
   資料庫設定。系統將識別以下索引：
@@ -24,16 +32,24 @@ class FrameworkConfig {
   * name：資料庫名稱，預設 ```default```
   * username：帳號，預設 ```root```
   * password：密碼 ，預設 空
+
 <br>
 
 * ###### $lang
   預設語系名稱。需要與 [SOURCE_DIR](SOURCE_DIR)/lang 目錄中檔名一致。
 
-
 <br>
 
 ## 應用
-設定路由，詳細路由設定請參考[這裡](路由)
+設定會話，詳細選項請參考 [session_start](http://php.net/manual/en/function.session-start.php)
+```php
+SingleMVC::$config->session = [
+    'read_and_close' => true,
+];
+```
+<br>
+
+設定路由，詳細路由設定請參考 [這裡](路由)
 ```php
 SingleMVC::$config->routes = [
     'default' => 'welcome/index',
