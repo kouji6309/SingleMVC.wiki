@@ -9,7 +9,7 @@
 * ```options```
 * ```patch```
 
-除了 ```get``` 以外，使用時僅需再 [進入點](路由#執行) 後加上 ```_動作``` 即可。
+除了 ```get``` 以外，使用時僅需再 [進入點](控制器與路由#控制器) 後加上 ```_動作``` 即可。
 
 <br>
 
@@ -38,7 +38,7 @@ public function login_post() {
 
 <br>
 
-處理有包含 GET 資料的請求
+處理有包含 GET 資料的 PUT 請求
 ```php
 public function user_put() {
     $data = input();                // 取得 PUT 的資料

@@ -49,7 +49,7 @@ SingleMVC::$config->session = [
 ```
 <br>
 
-設定路由，詳細路由設定請參考 [這裡](路由)
+設定路由，詳細路由設定請參考 [這裡](控制器與路由#路由)
 ```php
 SingleMVC::$config->routes = [
     'default' => 'welcome/index',

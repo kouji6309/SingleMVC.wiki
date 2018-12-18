@@ -10,7 +10,7 @@ abstract class Controller { }
 <br>
 
 ## 應用
-建立請求的進入點，路由設定請參考[這裡](路由)，REST用法參考[這裡](REST)
+建立請求的進入點，路由設定請參考 [這裡](控制器與路由#路由)，REST 用法參考 [這裡](REST)
 ```php
 class welcome extends Controller {
     public function index() {
