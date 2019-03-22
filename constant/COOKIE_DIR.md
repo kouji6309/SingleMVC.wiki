@@ -1,4 +1,4 @@
-﻿## 說明
+## 說明
 定義使用 request 相關函數時，cURL 儲存 Cookie 的目錄。
 
 <br>

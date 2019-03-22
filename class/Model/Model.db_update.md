@@ -1,4 +1,4 @@
-﻿## 說明
+## 說明
 更新資料。此方法亦可用來刪除資料。通常都在 [db_prepare](Model.db_prepare) 或 [db_bind](Model.db_bind) 之後執行。
 
 <br>

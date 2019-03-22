@@ -1,4 +1,4 @@
-﻿## 說明
+## 說明
 程式根目錄，如果沒有自行定義，框架將會定義成 [執行腳本(SCRIPT_FILENAME)](https://secure.php.net/manual/en/reserved.variables.server.php) 所在的目錄。
 
 在框架中被用來定義 [SOURCE_DIR](SOURCE_DIR) 。

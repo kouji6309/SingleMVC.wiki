@@ -1,4 +1,4 @@
-﻿## 說明
+## 說明
 輸出資料至緩衝區。[SingleMVC::output](SingleMVC#output) 的別名。  
 此函數通常用來做最後的輸出，若是要在 View 中印出變數，請使用原生 [echo](http://php.net/manual/en/function.echo.php) 函數
 

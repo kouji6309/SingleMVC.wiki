@@ -1,4 +1,4 @@
-﻿## 說明
+## 說明
 [JSON Web Token](https://jwt.io/) 編碼。
 
 <br>
