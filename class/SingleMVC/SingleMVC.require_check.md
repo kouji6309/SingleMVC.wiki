@@ -1,4 +1,4 @@
-﻿## 說明
+## 說明
 檢查檔案是否可以載入。路徑結尾若不為 ```.php``` 將會自動加入 ```.php```。
 
 在框架中被 [SingleMVC::require](SingleMVC.require) 用來做載入前的檢查。

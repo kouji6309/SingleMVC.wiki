@@ -1,4 +1,4 @@
-﻿## 說明
+## 說明
 時間紀錄用變數。使用在 [stopwatch](stopwatch) 和 [stopwatch_format](stopwatch_format) 中。
 
 <br>

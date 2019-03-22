@@ -1,4 +1,4 @@
-﻿## 說明
+## 說明
 格式化輸出儲存於 [$_TIME](%24_TIME) 中的時間紀錄。使用 [stopwatch](stopwatch) 紀錄時間。
 
 <br>

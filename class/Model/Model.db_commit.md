@@ -1,4 +1,4 @@
-﻿## 說明
+## 說明
 提交交易，[PDO::commit](https://secure.php.net/manual/en/pdo.commit.php) 的別名。一般與 [db_begin](Model.db_begin) 和 [db_rollBack](Model.db_rollBack) 一起使用。
 
 <br>

@@ -1,4 +1,4 @@
-﻿## 說明
+## 說明
 記錄除錯資訊。
 
 若有定義 [DEBUG_DIR](DEBUG_DIR) ，則將會把訊息存入 DEBUG_DIR\debug.log
