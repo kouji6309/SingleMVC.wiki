@@ -49,6 +49,7 @@ abstract class Model {
         int $length = -1,
         bool $get_header = false
     );
+    protected static array request_parse(string $response);
 }
 ```
 <br>
@@ -111,6 +112,9 @@ abstract class Model {
 
 * ###### [request_run](Model.request_run)
   執行多個非同步請求。
+
+* ###### [request_parse](Model.request_parse)
+  解析請求的回應。
 
 <br>
 
