@@ -1,5 +1,5 @@
 ## 說明
-資料夾分隔符號，DIRECTORY_SEPARATOR 的縮寫。在 Windows 系統中為 ```\```，在 Uinx 系統中為 ```/``` 。
+資料夾分隔符號 ```DIRECTORY_SEPARATOR``` 的縮寫。在 Windows 系統中為 ```\```，在 Uinx 系統中為 ```/``` 。
 
 <br>
 

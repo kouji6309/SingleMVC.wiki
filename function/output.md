@@ -11,11 +11,11 @@ string output(string $view, mixed $data = [], mixed $flag = false);
 
 #### 參數
 * ###### view
-  輸出種類。輸出前將設定對應的 Content-Type，若非有效值 ，會指定為 octet-stream。  
-  有效值：json、html、text、jpeg、png 和 View 名稱。
+  輸出種類。輸出前將設定對應的 ```Content-Type```，若非有效值 ，會指定為 ```octet-stream```。  
+  有效值：```json```、```html```、```text```、```jpeg```、```png``` 和 View 名稱。
 
 * ###### data
-  輸出的資料。若為陣列或物件且 view 為 View 名稱將會展開成員。
+  輸出的資料。若為陣列或物件且 ```view``` 為 View 名稱將會展開成員。
 
 * ###### flag
   附加選項。

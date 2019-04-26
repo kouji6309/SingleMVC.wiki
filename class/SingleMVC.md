@@ -19,6 +19,8 @@ class SingleMVC {
     public static string output(string $view, mixed $data = [], bool $cr = false);
     public static string lang(string $key = '');
     public static bool lang_load(string $lang = '', string &$now = null);
+	public static mixed function composer_update(bool $details = false);
+	public static mixed function check_for_updates(bool $details = false);
 }
 ```
 <br>
@@ -54,6 +56,12 @@ class SingleMVC {
 
 * ###### [lang_load](lang_load)
   讀取語系。
+
+* ###### [composer_update](SingleMVC.composer_update)
+  下載或更新 Composer 套件。
+
+* ###### [check_for_updates](check_for_updates)
+  檢查框架更新。
 
 
 <br>

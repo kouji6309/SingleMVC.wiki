@@ -19,11 +19,11 @@ protected static resource request_async(
   此數值將會設定 ```CURLOPT_URL```。   
 
 * ###### method
-  請求方法，一般使用 GET、POST、PUT、DELETE、OPTIONS。   
+  請求方法，一般使用 ```GET```、```POST```、```PUT```、```DELETE```、```OPTIONS```。  
   此數值將會設定 ```CURLOPT_CUSTOMREQUEST```。  
 
 * ###### data
-  輸入資料，會根據 method 與 option['Header']['Content-Type'] 不同而有所處理。  
+  輸入資料，會根據 ```method``` 與 ```option['Header']['Content-Type']``` 不同而有所處理。  
 
 * ###### option
   設定選項，相同於 [Model::request](Model.request#option)。

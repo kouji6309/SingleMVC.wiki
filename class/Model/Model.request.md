@@ -24,7 +24,7 @@ protected static mixed request(
   此數值將會設定 ```CURLOPT_CUSTOMREQUEST```。  
 
 * ###### data
-  輸入資料，會根據 method 與 option['Header']['Content-Type'] 不同而有所處理。  
+  輸入資料，會根據 ```method``` 與 ```option['Header']['Content-Type']``` 不同而有所處理。  
 
 * ###### option
   設定選項，可用以下索引名稱：  

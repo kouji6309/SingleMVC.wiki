@@ -15,7 +15,7 @@ require('SingleMVC.php');
 ```
 <br>
 
-2. 檢查腳本是否合法呼叫，寫在 index.php 以外的其他腳本的第一行
+2. 檢查腳本是否合法呼叫，寫在 ```index.php``` 以外的其他腳本的第一行
 ```php
 defined('ROOT') or die('Access denied');
 ```

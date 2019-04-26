@@ -1,5 +1,5 @@
 ## 說明
-解析請求的回應。通常不需要用到它，僅在回應有多個 header 時 (通常是有用 Proxy 導致的)，再次解析回應的 header 與 content。
+解析請求的回應。通常不需要用到它，僅在回應有多個 header 時 (通常是有用 Proxy 導致的)，再次解析回應的 ```header``` 與 ```content```。
 
 <br>
 
@@ -13,7 +13,7 @@ protected static array request_parse(string $response);
   回應資料。
 
 #### 回應
-* 陣列：已解析的 header 和 content。
+* 陣列：已解析的 ```header``` 和 ```content```。
 
 <br>
 
