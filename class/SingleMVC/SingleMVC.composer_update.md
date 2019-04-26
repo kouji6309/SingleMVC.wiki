@@ -23,7 +23,7 @@ public static mixed composer_update(bool $details = false);
 ```php
 $result = SingleMVC::composer_update(true);
 if ($result['status'] !== 0) {
-	exit($result['message']);
+    exit($result['message']);
 }
 ```
 <br>

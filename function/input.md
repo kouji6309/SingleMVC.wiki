@@ -18,7 +18,7 @@ mixed input(mixed $key = null, string $type = null);
 
 #### 回應
 * 字串/陣列：符合 ```key``` 和 ```type``` 的內容。
-* null：找不到資料。
+* ```null```：找不到資料。
 
 <br>
 
