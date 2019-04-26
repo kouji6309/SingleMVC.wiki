@@ -14,16 +14,16 @@ mixed input(mixed $key = null, string $type = null);
 
 * ###### type
   輸入種類。如果未指定，將使用目前請求方法中的資料。  
-  有效值：get、post、put、delete、head、connect、options、patch、file。
+  有效值：```get```、```post```、```put```、```delete```、```head```、```connect```、```options```、```patch```、```file```。
 
 #### 回應
-* 字串/陣列：符合 key 和 type 的內容。
+* 字串/陣列：符合 ```key``` 和 ```type``` 的內容。
 * null：找不到資料。
 
 <br>
 
 ## 應用
-在 GET 請求中取得索引為 q 的資料
+在 ```GET``` 請求中取得索引為 ```q``` 的資料
 ```php
 public function index() {
     $query = input('q');
@@ -31,7 +31,7 @@ public function index() {
 ```
 <br>
 
-在 GET 請求中取得索引為 data 中 name 的資料
+在 ```GET``` 請求中取得索引為 ```data``` 中 ```name``` 的資料
 ```php
 public function indext() {
     $name = input(['data', 'name']);
@@ -39,7 +39,7 @@ public function indext() {
 ```
 <br>
 
-在 POST 請求中取得網址中索引為 q 的資料 (REST 用法參考[這裡](REST))
+在 ```POST``` 請求中取得網址中索引為 ```q``` 的資料 (REST 用法參考[這裡](REST))
 ```php
 public function index_post() {
     $query = input('q', 'get');
@@ -47,7 +47,7 @@ public function index_post() {
 ```
 <br>
 
-在 POST 請求中取得上傳的檔案
+在 ```POST``` 請求中取得上傳的檔案
 ```php
 public function index_post() {
     $files = input('file');
@@ -55,7 +55,7 @@ public function index_post() {
 ```
 <br>
 
-在 PUT 請求中取得輸入的資料
+在 ```PUT``` 請求中取得輸入的資料
 ```php
 public function index_put() {
     $data = input();

@@ -13,18 +13,18 @@ mixed lang(mixed $key = '');
   索引名稱。
 
 #### 回應
-符合 key 的內容。若無符合傳回 ```{MISSING}```
+符合```key``` 的內容。若無符合傳回 ```{MISSING}```
 
 <br>
 
 ## 應用
-取得 title 的語系
+取得 ```title``` 的語系
 ```php
 $title = lang('title');
 ```
 <br>
 
-取得 home 索引下 title 的語系
+取得 ```home``` 索引下 ```title``` 的語系
 ```php
 $title = input(['home', 'title']);
 ```

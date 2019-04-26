@@ -15,7 +15,7 @@
 
 ## 範例
 
-一般 GET 動作
+一般 ```GET``` 動作
 ```php
 public function login() {
     output('header');
@@ -26,7 +26,7 @@ public function login() {
 
 <br>
 
-接收 POST 的資料
+接收 ```POST``` 的資料
 ```php
 public function login_post() {
     $user = input('username');
@@ -38,7 +38,7 @@ public function login_post() {
 
 <br>
 
-處理有包含 GET 資料的 PUT 請求
+處理有包含 ```GET``` 資料的 ```PUT``` 請求
 ```php
 public function user_put() {
     $data = input();                // 取得 PUT 的資料
@@ -50,7 +50,7 @@ public function user_put() {
 
 <br>
 
-處理 DELETE 請求
+處理 ```DELETE``` 請求
 ```php
 public function message_delete($msg_id = -1) {
     if ($msg_id != -1)

@@ -12,6 +12,8 @@
     * [output](output)
     * [lang](lang)
     * [lang_load](lang_load)
+    * [composer_update](SingleMVC.composer_update)
+    * [check_for_updates](check_for_updates)
   * [FrameworkConfig](FrameworkConfig)
   * [Controller](Controller)
   * [Model](Model)  
