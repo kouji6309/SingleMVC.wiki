@@ -24,7 +24,7 @@ string output(string $view, mixed $data = [], mixed $flag = false);
 
 #### 回應
 * 字串：輸出至緩衝區的內容。
-* null：不傳回。
+* ```null```：不傳回。
 
 <br>
 

@@ -1,5 +1,5 @@
 ## 說明
-檢查框架更新。使用 [VERSION](VERSION) 比對線上版本。[SingleMVC::check_for_updates](SingleMVC#check_for_updates) 的別名。
+檢查框架更新，使用 [VERSION](VERSION) 比對[線上](https://github.com/kouji6309/SingleMVC/blob/master/SingleMVC.php)版本。[SingleMVC::check_for_updates](SingleMVC#check_for_updates) 的別名。
 
 <br>
 
