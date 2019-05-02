@@ -6,7 +6,7 @@
 
 ## 原型
 ```php
-string output(string $view, mixed $data = [], mixed $flag = false);
+mixed output(string $view, mixed $data = [], mixed $flag = false);
 ```
 
 #### 參數

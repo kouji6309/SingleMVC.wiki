@@ -13,11 +13,11 @@ class SingleMVC {
     
     /* 方法 */
     public __construct(array $args = []);
-    public static string require($file);
-    public static string require_check($file);
+    public static mixed require(string $file);
+    public static mixed require_check(string $file);
     public static mixed input(string $key = null, string $type = null);
-    public static string output(string $view, mixed $data = [], bool $cr = false);
-    public static string lang(string $key = '');
+    public static mixed output(string $view, mixed $data = [], bool $cr = false);
+    public static mixed lang(string $key = '');
     public static bool lang_load(string $lang = '', string &$now = null);
     public static mixed function composer_update(bool $details = false);
     public static mixed function check_for_updates(bool $details = false);
