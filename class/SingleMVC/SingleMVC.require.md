@@ -7,7 +7,7 @@
 
 ## 原型
 ```php
-public static string require($file);
+public static mixed require(string $file);
 ```
 
 #### 參數
