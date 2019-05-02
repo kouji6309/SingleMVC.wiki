@@ -12,15 +12,16 @@ class SingleMVC {
     public static array $view;
     
     /* 方法 */
-    public __construct();
+    public __construct(array $args = []);
     public static string require($file);
     public static string require_check($file);
     public static mixed input(string $key = null, string $type = null);
     public static string output(string $view, mixed $data = [], bool $cr = false);
     public static string lang(string $key = '');
     public static bool lang_load(string $lang = '', string &$now = null);
-	public static mixed function composer_update(bool $details = false);
-	public static mixed function check_for_updates(bool $details = false);
+    public static mixed function composer_update(bool $details = false);
+    public static mixed function check_for_updates(bool $details = false);
+    public static void autoload_register();
 }
 ```
 <br>
@@ -36,7 +37,7 @@ class SingleMVC {
   單頁用的 View 內容。
 
 #### 方法
-* ###### __construct
+* ###### [__construct](SingleMVC.__construct)
   建構函數。在建立時同時會執行 SingleMVC 框架的內容。
 
 * ###### [require](SingleMVC.require)
@@ -63,11 +64,14 @@ class SingleMVC {
 * ###### [check_for_updates](check_for_updates)
   檢查框架更新。
 
+* ###### [autoload_register](SingleMVC.autoload_register)
+  註冊自動載入函數。
+
 
 <br>
 
 ## 應用
-當定義常數 [PAUSE](PAUSE) 後，需自行建立 SingleMVC 實例。
+1.當定義常數 [PAUSE](PAUSE) 後，需自行建立 SingleMVC 實例。
 ```php
 define('PAUSE', true);
 require('SingleMVC.php');
@@ -76,4 +80,19 @@ require('SingleMVC.php');
 
 // 手動建立實例
 new SingleMVC();
+```
+<br>
+
+2.在使用 [PHPUnit](https://phpunit.de/) 時需要測試完整流程，參數見 [__construct](SingleMVC.__construct) 建構式。
+```php
+<?php
+class CoreTest extends PHPUnit\Framework\TestCase {
+    public function test_index() {
+        new SingleMVC([
+            'REQUEST_URI' => '/welcome/index?ref=logo',
+        ]);
+
+        // 做點測試
+    }
+}
 ```
