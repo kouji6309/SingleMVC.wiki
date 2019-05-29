@@ -1,3 +1,4 @@
+
 ## 說明
 綁定數值。通常接在 [db_prepare](Model.db_prepare) 後面。
 

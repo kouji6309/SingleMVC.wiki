@@ -1,3 +1,4 @@
+
 ## 說明
 取得語系內容。[SingleMVC::lang](SingleMVC#lang-1) 的別名。
 

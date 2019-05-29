@@ -1,3 +1,4 @@
+
 ## 說明
 執行一個或多個請求資源。通常接在 [Model::request_async](Model.request_async) 後面。
 
@@ -111,6 +112,3 @@ foreach ($result as $r) {
     }
 }
 ```
-<br>
-
-

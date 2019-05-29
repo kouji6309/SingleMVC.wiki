@@ -1,3 +1,4 @@
+
 ## 說明
 取得輸入的資料。[SingleMVC::input](SingleMVC#input) 的別名。
 

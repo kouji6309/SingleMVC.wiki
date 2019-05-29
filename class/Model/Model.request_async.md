@@ -1,3 +1,4 @@
+
 ## 說明
 建立一個即將對指定網址請求的資源，但不執行請求。通常接續使用 [Model::request_run](Model.request_run)。
 
@@ -47,4 +48,3 @@ for ($i = 1; $i <= 10; $i++) {
 }
 $result = self::request_run($chs);
 ```
-<br>

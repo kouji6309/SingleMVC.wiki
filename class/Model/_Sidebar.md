@@ -1,3 +1,4 @@
+
 ## Single MVC 目錄
 
 #### [入門](入門)
@@ -27,5 +28,6 @@
     * [request](Model.request)
     * [request_async](Model.request_async)
     * [request_run](Model.request_run)
+    * [request_parse](Model.request_parse)
 * [函數](參考#函數)
 * [變數](參考#變數)

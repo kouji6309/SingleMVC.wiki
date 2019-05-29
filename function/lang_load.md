@@ -1,3 +1,4 @@
+
 ## 說明
 載入指定的語系。載入成功後即不再載入其他語系。[SingleMVC::lang_load](SingleMVC#lang_load) 的別名。
 

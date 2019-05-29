@@ -1,5 +1,6 @@
+
 ## 說明
-下載或更新 composer 套件。  
+下載或更新 [Composer](https://getcomposer.org/) 套件。  
 
 <br>
 
@@ -19,7 +20,7 @@ public static mixed composer_update(bool $details = false);
 <br>
 
 ## 應用
-更新 composer 套件
+更新 [Composer](https://getcomposer.org/) 套件
 ```php
 $result = SingleMVC::composer_update(true);
 if ($result['status'] !== 0) {
