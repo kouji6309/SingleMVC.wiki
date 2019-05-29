@@ -1,3 +1,4 @@
+
 ## 說明
 紀錄執行時間。資料將存於 [$_TIME](%24_TIME) 中。可以用 [stopwatch_format](stopwatch_format) 格式化輸出。
 

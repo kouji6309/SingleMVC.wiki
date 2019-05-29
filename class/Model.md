@@ -1,3 +1,4 @@
+
 ## 說明
 模型的基底類別。
 
@@ -119,7 +120,7 @@ abstract class Model {
 <br>
 
 ## 應用
-建立模型，並使用框架提供的功能
+建立模型，並使用 SingleMVC 提供的功能
 ```php
 class News extends Model {
     public function getNews($id) {

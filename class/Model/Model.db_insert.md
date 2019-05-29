@@ -1,3 +1,4 @@
+
 ## 說明
 插入資料。通常都在 [db_prepare](Model.db_prepare) 或 [db_bind](Model.db_bind) 之後執行。
 

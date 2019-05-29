@@ -1,3 +1,4 @@
+
 ## 說明
 對指定網址做請求，可用來下載或上傳資料。
 
@@ -20,7 +21,7 @@ protected static mixed request(
   此數值將會設定 ```CURLOPT_URL```。   
 
 * ###### method
-  請求方法，一般使用 GET、POST、PUT、DELETE、OPTIONS。   
+  請求方法，一般使用 ```GET```、```POST```、```PUT```、```DELETE```、```OPTIONS```。  
   此數值將會設定 ```CURLOPT_CUSTOMREQUEST```。  
 
 * ###### data
@@ -68,7 +69,7 @@ $result = self::request('https://www.example.com/api/login', 'post', $data);
 ```
 <br>
 
-傳送 JSON 資料到指定路徑
+傳送 ```JSON``` 資料到指定路徑
 ```php
 $data = [
     'username' => 'user',
@@ -91,4 +92,3 @@ if ($result['header']['Status'] == 200) {
     throw new Exception('Error');
 }
 ```
-<br>

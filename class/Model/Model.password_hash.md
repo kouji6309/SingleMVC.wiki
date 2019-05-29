@@ -1,7 +1,8 @@
+
 ## 說明
 建立密碼的雜湊值。原生函數 [password_hash](https://secure.php.net/manual/en/function.password-hash.php) 的別名。
 
-框架使用 PHP 預設加密演算法和 12 的難度。
+SingleMVC 使用 PHP 預設加密演算法和 12 的難度。
 
 <br>
 

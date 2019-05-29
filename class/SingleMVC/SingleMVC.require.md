@@ -1,7 +1,8 @@
+
 ## 說明
 載入檔案。載入前會用 [SingleMVC::require_check](SingleMVC.require_check) 檢查。
 
-在框架中被用來載入所有其他 PHP 檔案。
+在 SingleMVC 中被用來載入所有其他 PHP 檔案。
 
 <br>
 

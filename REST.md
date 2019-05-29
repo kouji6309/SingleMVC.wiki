@@ -1,5 +1,6 @@
 
-框架提供了易用的方法來處理不同動作與 [RESTful](https://zh.wikipedia.org/zh-tw/表現層狀態轉換) API，這裡會檢查以下八個動作：  
+SingleMVC 提供了易用的方法來處理不同動作與 [RESTful](https://zh.wikipedia.org/zh-tw/表現層狀態轉換) API，這裡會檢查以下八個動作：  
+
 * ```get```
 * ```post```
 * ```put```

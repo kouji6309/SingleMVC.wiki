@@ -1,7 +1,8 @@
+
 ## 說明
 程式根目錄，如果沒有自行定義，框架將會定義成 [執行腳本(SCRIPT_FILENAME)](https://secure.php.net/manual/en/reserved.variables.server.php) 所在的目錄。
 
-在框架中被用來定義 [SOURCE_DIR](SOURCE_DIR) 。
+在 SingleMVC 中被用來定義 [SOURCE_DIR](SOURCE_DIR) 。
 
 <br>
 
@@ -35,6 +36,6 @@ $data = file_get_contents(ROOT.DS.'data'.DS.'file.txt');
 <br>
 
 ## 注意
-自行定義 ROOT 一定要在 ```require('SingleMVC.php');``` 之前，不然框架就會去定義它。
+自行定義 ROOT 一定要在 ```require('SingleMVC.php');``` 之前，不然 SingleMVC 就會去定義它。
 
 資料夾分隔符號 [DS](DS) 在 ```require('SingleMVC.php');``` 之前不會被定義，這時請不要用它。

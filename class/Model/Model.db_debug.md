@@ -1,3 +1,4 @@
+
 ## 說明
 取得除錯資訊。需要 [$db_statement](Model.db_statement) 有物件才可執行。
 
