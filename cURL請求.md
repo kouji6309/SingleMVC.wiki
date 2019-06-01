@@ -25,7 +25,7 @@ $html = self::request('https://www.example.com/', 'GET', [
 
 <br>
 
-使用 ```POST``` 傳資料；若 Query 參數，以索引 ```_GET``` 放在 ```option``` 參數裡面，更多選項可參考[這裡](Model.request)。
+使用 ```POST``` 傳資料，若有 Query 參數，以索引 ```_GET``` 放在 ```option``` 參數裡面，更多選項可參考[這裡](Model.request)。
 ```php
 // 一般請求
 $html = self::request('https://www.example.com/', 'POST', [
@@ -89,7 +89,7 @@ $cookie_file = 'www.example.com.tmp';
 $html = self::request('https://www.example.com/login', 'POST', [
     'username' => 'user', 'password' => '********'
 ], [
-	'Cookie-File' => $cookie_file
+    'Cookie-File' => $cookie_file
 ]);
 
 // 第二個請求
