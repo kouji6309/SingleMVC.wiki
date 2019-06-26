@@ -8,6 +8,7 @@
   * [DS](DS)  
   * [VERSION](VERSION)
   * [ROOT](ROOT)
+  * [HOST](HOST)
   * [VROOT](VROOT)
   * [SOURCE_DIR](SOURCE_DIR)
   * [LANG](LANG(常數))  
