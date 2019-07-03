@@ -10,6 +10,8 @@
   * [header_404](header_404)
   * [input](input)
   * [output](output)
+  * [session](session)
+  * [cookie](cookie)
   * [lang](lang)
   * [lang_load](lang_load)
   * [starts_with](starts_with)
