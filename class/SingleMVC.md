@@ -18,6 +18,18 @@ class SingleMVC {
     public static mixed require_check(string $file);
     public static mixed input(string $key = null, string $type = null);
     public static mixed output(string $view, mixed $data = [], bool $cr = false);
+
+    public static mixed session(string $key, mixed $value = null);
+    public static mixed cookie(
+        string $key,
+        mixed $value = null,
+        mixed $expires = 0,
+        string $path = '',
+        string $domain = '',
+        bool $secure = false,
+        bool $httponly = false
+    );
+
     public static mixed lang(string $key = '');
     public static bool lang_load(string $lang = '', string &$now = null);
     public static mixed function composer_update(bool $details = false);
@@ -49,9 +61,15 @@ class SingleMVC {
 
 * ###### [input](input)
   取得輸入的資料。
-
+  
 * ###### [output](output)
   輸出 View。
+
+* ###### [session](session)
+  取得或設定 Session。
+
+* ###### [cookie](cookie)
+  取得或設定 Cookie。
 
 * ###### [lang](lang)
   取得語系內容。
