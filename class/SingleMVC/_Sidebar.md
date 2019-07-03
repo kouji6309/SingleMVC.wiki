@@ -12,6 +12,8 @@
     * [require_check](SingleMVC.require_check)
     * [input](input)
     * [output](output)
+    * [session](session)
+    * [cookie](cookie)
     * [lang](lang)
     * [lang_load](lang_load)
     * [composer_update](SingleMVC.composer_update)
