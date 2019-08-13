@@ -42,7 +42,7 @@ output('text', ' 線上版本 '.$data['online'].'，目前版本 '.$data['curren
 ```
 <br>
 
-更新框架，搭配 [__FRAMEWORK__](__FRAMEWORK__) 以更新框架檔案
+更新框架，搭配 [\_\_FRAMEWORK__](__FRAMEWORK__) 以更新框架檔案
 ```php
 public function update() {
     if (($r = check_for_updates(true)) && $r['result'] < 0) {
