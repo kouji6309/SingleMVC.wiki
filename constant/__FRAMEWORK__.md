@@ -1,6 +1,6 @@
 
 ## 說明
-框架檔案所在位置。定義成框架的 [__FILE__](https://www.php.net/manual/en/language.constants.predefined.php)。
+框架檔案所在位置。定義成框架的 [\_\_FILE__](https://www.php.net/manual/en/language.constants.predefined.php)。
 
 <br>
 
