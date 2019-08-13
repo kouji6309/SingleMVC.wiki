@@ -15,7 +15,7 @@ mixed check_for_updates(bool $details = false);
 
 #### 回應
 * 布林：表示是否有新版。
-* 陣列：包含結果、線上版本與目前版本。
+* 陣列：包含結果、線上版本、目前版本與原始碼。
 
 <br>
 
@@ -39,4 +39,20 @@ if ($data['result'] == 0) {
     output('text', '版本較新');
 }
 output('text', ' 線上版本 '.$data['online'].'，目前版本 '.$data['current']);
+```
+<br>
+
+更新框架，搭配 [__FRAMEWORK__](__FRAMEWORK__) 以更新框架檔案
+```php
+public function update() {
+    if (($r = check_for_updates(true)) && $r['result'] < 0) {
+        if (file_put_contents(__FRAMEWORK__, $r['file'])) {
+            output('text', 'Framework has been updated.');
+        } else {
+            output('text', 'Unable to update framework.');
+        }
+    } else {
+        output('text', 'Framework is up-to-date.');
+    }
+}
 ```
