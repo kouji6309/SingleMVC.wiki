@@ -12,6 +12,7 @@ class FrameworkConfig {
     public array $routes;
     public array $db;
     public string $lang;
+    public bool $auto_update;
 }
 ```
 
@@ -38,6 +39,11 @@ class FrameworkConfig {
 
 * ###### $lang
   預設語系名稱。需要與 [SOURCE_DIR](SOURCE_DIR)/lang 目錄中檔名一致。
+
+<br>
+
+* ###### $auto_update
+  指定是否要自動更新框架。開啟後會於每次執行呼叫 [check_for_updates](check_for_updates) 檢查並更新。效能問題參考[這裡](check_for_updates#注意)
 
 <br>
 
