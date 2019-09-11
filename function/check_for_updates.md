@@ -1,6 +1,9 @@
 
 ## 說明
-檢查 SingleMVC 更新，使用 [VERSION](VERSION) 比對[線上](https://github.com/kouji6309/SingleMVC/blob/master/SingleMVC.php)版本。[SingleMVC::check_for_updates](SingleMVC#check_for_updates) 的別名。
+檢查 SingleMVC 更新，使用 [VERSION](VERSION) 比對[線上](https://github.com/kouji6309/SingleMVC/blob/master/SingleMVC.php)版本。[SingleMVC::check_for_updates](SingleMVC#check_for_updates) 的別名。  
+
+開啟 [auto_update](FrameworkConfig#auto_update) 將會在有新版時，自動下載並覆蓋框架 [\_\_FRAMEWORK__](__FRAMEWORK__) 的檔案。  
+
 
 <br>
 
@@ -56,3 +59,7 @@ public function update() {
     }
 }
 ```
+<br>
+
+## 注意
+函數內部使用 [file_get_contents](https://www.php.net/manual/en/function.file-get-contents.php) 取得最新原始碼，若未開啟 [auto_update](FrameworkConfig#auto_update)，將會每次請求時下載原始碼；反之依照 ```PHP.ini``` 或預設的設定，原始碼可能會有 180 秒、更多或更少的快取時間，因此不用擔心效能問題。  
