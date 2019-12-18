@@ -25,7 +25,7 @@ $html = self::request('https://www.example.com/', 'GET', [
 
 <br>
 
-ㄏノ ```POST``` 肚戈璝Τ Query 把计ま ```_GET```  ```option``` 把计柑匡兜把σ[硂柑](Model.request)
+ㄏノ ```POST``` 肚戈璝Τ Query 把计ま ```_GET```  ```data``` 把计柑
 ```php
 // 叫―
 $html = self::request('https://www.example.com/', 'POST', [
@@ -34,8 +34,7 @@ $html = self::request('https://www.example.com/', 'POST', [
 
 // URL Τ把计
 $html = self::request('https://www.example.com/', 'POST', [
-    'key' => 'value'
-], [
+    'key' => 'value',
     '_GET' => [
         'get_key' => 'get_value'
     ]
