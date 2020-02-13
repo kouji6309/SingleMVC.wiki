@@ -12,7 +12,7 @@ mixed output(string $view, mixed $data = [], mixed $flag = false);
 
 #### 參數
 * ###### view
-  輸出種類。輸出前將設定對應的 ```Content-Type```，若非有效值 ，會指定為 ```octet-stream```。  
+  輸出種類。輸出前將設定對應的 ```Content-Type```，若非有效值 ，會指定為 ```octet-stream```，若再包含 ```.``` 則會視為下載檔案。  
   有效值：```json```、```html```、```text```、```jpeg```、```png``` 和 View 名稱。
 
 * ###### data
@@ -67,4 +67,11 @@ output('png', imagecreatefrompng(ROOT.DS.'images'.DS.'logo.png'));
 取得 JSON
 ```php
 $json = output('json', ['key' => 'value'], true);
+```
+
+<br>
+
+下載檔案
+```php
+output('foo.zip', file_get_contents(ROOT.DS.'files'.DS.'foo.zip'));
 ```
