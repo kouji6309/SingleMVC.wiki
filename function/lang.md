@@ -6,7 +6,7 @@
 
 ## 原型
 ```php
-mixed lang(mixed $key = '');
+lang(mixed $key = '') : mixed
 ```
 
 #### 參數

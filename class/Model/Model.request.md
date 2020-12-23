@@ -6,13 +6,13 @@
 
 ## 原型
 ```php
-protected static mixed request(
+protected static request(
     string $url,
     string $method = 'get',
     mixed $data = [],
     array $option = [],
     bool $get_header = false
-);
+) : mixed
 ```
 
 #### 參數

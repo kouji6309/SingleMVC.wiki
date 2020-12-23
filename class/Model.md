@@ -8,49 +8,49 @@
 ```php
 abstract class Model {
     /* 屬性 */
-    protected static PDO $db_pdo;
-    protected PDOStatement $db_statement;
+    protected static $db_pdo : PDO
+    protected $db_statement : PDOStatement
     
     /* 方法 */
-    protected bool db_connect();
-    protected string db_debug();
-    protected bool db_begin();
-    protected bool db_commit();
-    protected bool db_rollBack();
-    protected PDOStatement db_query(string $statement);
-    protected PDOStatement db_prepare(string $statement);
-    protected mixed db_insert();
-    protected array db_select(bool $force_array = false);
-    protected int db_update();
-    protected bool db_bind(
+    protected db_connect() : bool
+    protected db_debug() : string
+    protected db_begin() : bool
+    protected db_commit() : bool
+    protected db_rollBack() : bool
+    protected db_query(string $statement) : PDOStatement
+    protected db_prepare(string $statement) : PDOStatement
+    protected db_insert() : mixed
+    protected db_select(bool $force_array = false) : array
+    protected db_update() : int
+    protected db_bind(
         mixed $parameter,
         mixed $value = '',
         int $type = PDO::PARAM_STR
-    );
+    ) : bool
 
-    protected static string password_hash(string $password);
-    protected static bool password_verify(string $password, string $hash);
+    protected static password_hash(string $password) : string
+    protected static password_verify(string $password, string $hash) : bool
 
-    protected static mixed request(
+    protected static request(
         string $url,
         string $method = 'get',
         mixed $data = [],
         array $option = [],
         bool $get_header = false
-    );
-    protected static resource request_async(
+    ) : mixed
+    protected static request_async(
         string $url,
         string $method = 'get',
         mixed $data = [],
         array $option = []
-    );
-    protected static mixed request_run(
+    ) : CurlHandle
+    protected static request_run(
         mixed $rs,
         int $start = 0,
         int $length = -1,
         bool $get_header = false
-    );
-    protected static array request_parse(string $response);
+    ) : mixed
+    protected static request_parse(string $response) : array
 }
 ```
 <br>

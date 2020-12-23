@@ -8,7 +8,7 @@ SingleMVC 使用 PHP 預設加密演算法和 12 的難度。
 
 ## 原型
 ```php
-protected static string password_hash(string $password);
+protected static password_hash(string $password) : string
 ```
 
 #### 參數

@@ -8,7 +8,7 @@
 
 ## 原型
 ```php
-mixed cookie(
+cookie(
     string $key,
     mixed $value = null,
     mixed $expires = 0,
@@ -16,7 +16,7 @@ mixed cookie(
     string $domain = '',
     bool $secure = false,
     bool $httponly = false
-);
+) : mixed
 ```
 
 #### 參數

@@ -6,7 +6,7 @@
 
 ## 原型
 ```php
-protected int db_update();
+protected db_update() : int
 ```
 
 #### 參數

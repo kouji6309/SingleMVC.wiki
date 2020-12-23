@@ -8,7 +8,7 @@
 
 ## 原型
 ```php
-string debug(mixed $msg = '');
+debug(mixed $msg = '') : string
 ```
 
 #### 參數

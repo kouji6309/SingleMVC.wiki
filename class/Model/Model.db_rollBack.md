@@ -6,7 +6,7 @@
 
 ## 原型
 ```php
-protected bool db_rollBack();
+protected db_rollBack() : bool
 ```
 
 #### 參數

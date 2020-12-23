@@ -6,7 +6,7 @@
 
 ## 原型
 ```php
-public __construct(array $args = []);
+public __construct(array $args = [])
 ```
 
 #### 參數

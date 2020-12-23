@@ -6,7 +6,7 @@
 
 ## 原型
 ```php
-protected bool db_commit();
+protected db_commit() : bool
 ```
 
 #### 參數

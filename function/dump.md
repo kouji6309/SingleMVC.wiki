@@ -6,7 +6,7 @@
 
 ## 原型
 ```php
-void dump(mixed $data [, mixed $...]);
+dump(mixed $data [, mixed $...]) : void
 ```
 
 #### 參數

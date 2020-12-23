@@ -6,7 +6,7 @@
 
 ## 原型
 ```php
-protected array db_select(bool $force_array = false);
+protected db_select(bool $force_array = false) : array
 ```
 
 #### 參數

@@ -9,7 +9,7 @@
 
 ## 原型
 ```php
-mixed check_for_updates(bool $details = false);
+check_for_updates(bool $details = false) : mixed
 ```
 
 #### 參數

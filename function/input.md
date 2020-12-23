@@ -6,7 +6,7 @@
 
 ## 原型
 ```php
-mixed input(mixed $key = null, string $type = null);
+input(mixed $key = null, string $type = null) : mixed
 ```
 
 #### 參數

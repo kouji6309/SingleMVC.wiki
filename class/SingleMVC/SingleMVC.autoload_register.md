@@ -8,7 +8,7 @@
 
 ## 原型
 ```php
-public static void autoload_register();
+public static autoload_register() : void
 ```
 
 #### 參數

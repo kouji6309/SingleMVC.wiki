@@ -6,12 +6,12 @@
 
 ## 原型
 ```php
-protected static mixed request_run(
+protected static request_run(
     mixed $rs,
     int $start = 0,
     int $length = -1,
     bool $get_header = false
-);
+) : mixed
 ```
 
 #### 參數

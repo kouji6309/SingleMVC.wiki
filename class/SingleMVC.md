@@ -8,19 +8,19 @@
 ```php
 class SingleMVC { 
     /* 屬性 */
-    public static FrameworkConfig $config;
-    public static array $lang;
-    public static array $view;
+    public static $config : FrameworkConfig
+    public static $lang : array
+    public static $view : array
     
     /* 方法 */
-    public __construct(array $args = []);
-    public static mixed require(string $file);
-    public static mixed require_check(string $file);
-    public static mixed input(string $key = null, string $type = null);
-    public static mixed output(string $view, mixed $data = [], bool $cr = false);
+    public __construct(array $args = [])
+    public static require(string $file) : mixed
+    public static require_check(string $file) : mixed
+    public static input([string $key = null, string $type = null]) : mixed
+    public static output(string $view, mixed $data = [], bool $cr = false) : mixed
 
-    public static mixed session(string $key, mixed $value = null);
-    public static mixed cookie(
+    public static session(string $key, mixed $value = null) : mixed;
+    public static cookie(
         string $key,
         mixed $value = null,
         mixed $expires = 0,
@@ -28,13 +28,13 @@ class SingleMVC {
         string $domain = '',
         bool $secure = false,
         bool $httponly = false
-    );
+    ) : mixed
 
-    public static mixed lang(string $key = '');
-    public static bool lang_load(string $lang = '', string &$now = null);
-    public static mixed function composer_update(bool $details = false);
-    public static mixed function check_for_updates(bool $details = false);
-    public static void autoload_register();
+    public static lang(string $key = '') : mixed
+    public static lang_load(string $lang = '', string &$now = null) : bool
+    public static composer_update(bool $details = false) : mixed
+    public static check_for_updates(bool $details = false) : mixed
+    public static autoload_register() : void
 }
 ```
 <br>

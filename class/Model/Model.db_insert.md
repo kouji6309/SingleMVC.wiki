@@ -6,7 +6,7 @@
 
 ## 原型
 ```php
-protected mixed db_insert();
+protected db_insert() : mixed
 ```
 
 #### 參數

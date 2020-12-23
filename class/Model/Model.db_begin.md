@@ -7,7 +7,7 @@
 
 ## 原型
 ```php
-protected bool db_begin();
+protected db_begin() : bool
 ```
 
 #### 參數

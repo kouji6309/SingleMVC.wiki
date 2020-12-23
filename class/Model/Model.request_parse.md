@@ -6,7 +6,7 @@
 
 ## 原型
 ```php
-protected static array request_parse(string $response);
+protected static request_parse(string $response) : array
 ```
 
 #### 參數
