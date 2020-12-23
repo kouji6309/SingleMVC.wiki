@@ -8,11 +8,11 @@ SingleMVC 的設定。可以自行在內部繼續新增其他屬性。
 ```php
 class FrameworkConfig { 
     /* 屬性 */
-    public array $session;
-    public array $routes;
-    public array $db;
-    public string $lang;
-    public bool $auto_update;
+    public $session : array
+    public $routes : array
+    public $db : array
+    public $lang : string
+    public $auto_update : bool
 }
 ```
 

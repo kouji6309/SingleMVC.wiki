@@ -8,7 +8,7 @@
 
 ## 原型
 ```php
-protected bool db_connect();
+protected db_connect() : bool
 ```
 
 #### 參數

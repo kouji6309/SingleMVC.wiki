@@ -6,7 +6,7 @@
 
 ## 原型
 ```php
-public static mixed composer_update(bool $details = false);
+public static composer_update(bool $details = false) : mixed
 ```
 
 #### 參數

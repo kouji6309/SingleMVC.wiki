@@ -8,7 +8,7 @@
 
 ## 原型
 ```php
-mixed session(string $key, mixed $value = null);
+session(string $key, mixed $value = null) : mixed
 ```
 
 #### 參數

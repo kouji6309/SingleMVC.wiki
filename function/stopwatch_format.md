@@ -6,7 +6,7 @@
 
 ## 原型
 ```php
-string stopwatch_format(array $format = []);
+stopwatch_format(array $format = []) : string
 ```
 
 #### 參數

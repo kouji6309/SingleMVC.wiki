@@ -6,7 +6,7 @@
 
 ## 原型
 ```php
-string jwt_encode(mixed $data, string $secret);
+jwt_encode(mixed $data, string $secret) : string
 ```
 
 #### 參數

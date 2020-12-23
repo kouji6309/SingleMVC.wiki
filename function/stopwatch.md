@@ -6,7 +6,7 @@
 
 ## 原型
 ```php
-void stopwatch(string $tag = '');
+stopwatch(string $tag = '') : void
 ```
 
 #### 參數

@@ -6,7 +6,7 @@
 
 ## 原型
 ```php
-void hdaer_404();
+header_404() : void
 ```
 
 #### 參數

@@ -6,12 +6,12 @@
 
 ## 原型
 ```php
-protected static resource request_async(
+protected static request_async(
     string $url,
     string $method = 'get',
     mixed $data = [],
     array $option = []
-);
+) : CurlHandle
 ```
 
 #### 參數

@@ -10,7 +10,7 @@
 
 ## 原型
 ```php
-protected static PDO $db_pdo;
+protected static $db_pdo : PDO
 ```
 <br>
 

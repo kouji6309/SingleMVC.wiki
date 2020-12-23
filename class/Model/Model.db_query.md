@@ -6,7 +6,7 @@
 
 ## 原型
 ```php
-protected PDOStatement db_query(string $statement);
+protected db_query(string $statement) : PDOStatement
 ```
 
 #### 參數

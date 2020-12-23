@@ -6,7 +6,7 @@
 
 ## 原型
 ```php
-bool lang_load(string $key = '', string &$now = '');
+lang_load(string $key = '', string &$now = '') : bool
 ```
 
 #### 參數

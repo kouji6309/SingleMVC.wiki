@@ -6,7 +6,7 @@
 
 ## 原型
 ```php
-protected string db_debug();
+protected db_debug() : string
 ```
 
 #### 參數

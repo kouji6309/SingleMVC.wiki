@@ -6,7 +6,7 @@
 
 ## 原型
 ```php
-protected bool db_bind(mixed $parameter, mixed $value = '', int $type = PDO::PARAM_STR);
+protected db_bind(mixed $parameter, mixed $value = '', int $type = PDO::PARAM_STR) : bool
 ```
 
 #### 參數

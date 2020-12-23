@@ -6,7 +6,7 @@
 
 ## 原型
 ```php
-protected static bool password_verify(string $password, string $hash);
+protected static password_verify(string $password, string $hash) : bool
 ```
 
 #### 參數

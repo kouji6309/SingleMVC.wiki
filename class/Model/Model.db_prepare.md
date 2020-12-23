@@ -8,7 +8,7 @@
 
 ## 原型
 ```php
-protected PDOStatement db_prepare(string $statement);
+protected db_prepare(string $statement) : PDOStatement
 ```
 
 #### 參數
