@@ -12,7 +12,7 @@ output(string $view, mixed $data = [], mixed $flag = false) : mixed
 
 #### 參數
 * ###### view
-  輸出種類。輸出前設定對應的 ```Content-Type````。若 ```view``` 包含 ```.``` 則以此為檔名下載檔案。  
+  輸出種類。輸出前設定對應的 ```Content-Type```。若 ```view``` 包含 ```.``` 則以此為檔名下載檔案。  
   有效值： View 名稱 或 ```json```、```html```、```text```、```jpeg```、```png``` 或 完整檔名。
 
 * ###### data
