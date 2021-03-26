@@ -29,11 +29,11 @@ class FrameworkConfig {
 <br>
 
 * ###### $db
-  資料庫設定。系統將識別以下索引：
-  * host：資料庫主機，預設 ```localhost```
-  * name：資料庫名稱，預設 ```default```
-  * username：帳號，預設 ```root```
-  * password：密碼 ，預設 空
+  資料庫設定。相同 [PDO 建構式](https://www.php.net/manual/en/pdo.construct.php) 的參數。
+  * dsn：資料來源名稱
+  * username：帳號
+  * password：密碼
+  * options：PDO 連線參數，
 
 <br>
 
@@ -69,10 +69,13 @@ SingleMVC::$config->routes = [
 設定資料庫
 ```php
 SingleMVC::$config->db = [
-    'host' => 'localhost',
-    'name' => 'my_db',
+    'dsn' => 'mysql:host=localhost;dbname=default_db;charset=utf8mb4',
     'username' => 'root',
     'password' => '********',
+    'options' => [
+        PDO::MYSQL_ATTR_INIT_COMMAND => 'SET NAMES utf8mb4',
+        PDO::ATTR_EMULATE_PREPARES => false,
+    ],
 ];
 ```
 <br>

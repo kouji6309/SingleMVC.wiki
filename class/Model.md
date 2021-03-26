@@ -12,7 +12,7 @@ abstract class Model {
     protected $db_statement : PDOStatement
     
     /* 方法 */
-    protected db_connect() : bool
+    protected db_connect(array $config = null) : bool
     protected db_debug() : string
     protected db_begin() : bool
     protected db_commit() : bool
