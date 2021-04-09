@@ -13,9 +13,7 @@ protected db_connect(array $config = null) : bool
 
 #### 參數
 * ###### config
-PDO 連線參數，結構相同 [FrameworkConfig](FrameworkConfig) 物件的 [db](FrameworkConfig#db) 變數。
-
-
+  PDO 連線參數，結構相同 [FrameworkConfig](FrameworkConfig) 物件的 [db](FrameworkConfig#db) 變數。
 
 #### 回應
 是否已連線。
