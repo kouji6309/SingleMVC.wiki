@@ -16,7 +16,7 @@ class SingleMVC {
     public __construct(array $args = [])
     public static require(string $file) : mixed
     public static require_check(string $file) : mixed
-    public static instanceof(string $val, array $types): bool
+    public static is_instanceof(string $val, array $types): bool
     public static input([string $key = null, string $type = null]) : mixed
     public static output(string $view, mixed $data = [], bool $cr = false) : mixed
 
@@ -60,7 +60,7 @@ class SingleMVC {
 * ###### [require_check](SingleMVC.require_check)
   檢查檔案是否可以載入。
   
-* ###### [instanceof](SingleMVC.instanceof)
+* ###### [is_instanceof](SingleMVC.is_instanceof)
   檢查變數是否為指定型別。
 
 * ###### [input](input)

@@ -6,7 +6,11 @@
 
 ## 原型
 ```php
-public static instanceof(string $val, array $types): bool
+public static is_instanceof(string $val, array $types): bool
+```
+
+```php
+public static instanceof(string $val, array $types): bool // 已淘汰，將於未來移除
 ```
 
 #### 參數
@@ -25,7 +29,7 @@ public static instanceof(string $val, array $types): bool
 檢查單一型別
 ```php
 $str = 'SingleMVC';
-SingleMVC::instanceof($str, 'string');
+SingleMVC::is_instanceof($str, 'string');
 ```
 <br>
 
@@ -33,5 +37,5 @@ SingleMVC::instanceof($str, 'string');
 檢查多種型別
 ```php
 $img = imagecreate(64, 64);
-SingleMVC::instanceof($img, ['GdImage', 'gd']);
+SingleMVC::is_instanceof($img, ['GdImage', 'gd']);
 ```
